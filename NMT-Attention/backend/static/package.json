@@ -122,7 +122,7 @@
     "stylelint-order": "^0.8.0",
     "stylelint-scss": "^2.2.0",
     "uglify-js": "^3.3.5",
-    "vnu-jar": "^17.11.1",
+    "vnu-jar": "^26.12.22",
     "workbox-build": "^2.1.2"
   },
   "engines": {
